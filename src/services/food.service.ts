@@ -58,7 +58,7 @@ Format:
     console.error("Failed to parse AI response:", e);
   }
 
-  // Save to DynamoDB
+  // Save meal to DynamoDB
   await dynamo
     .put({
       TableName: process.env.DYNAMO_TABLE_FOOD!,
@@ -68,3 +68,5 @@ Format:
 
   return food;
 };
+
+
